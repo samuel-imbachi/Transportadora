@@ -33,6 +33,12 @@ public class PasajeroControl {
     }
     public void eliminarPasajero(String documento) {
 
+        listaPasajeros.removeIf(
+                pasajero -> pasajero
+                        .getDocumento()
+                        .equals(documento)
+        );
+    }
     public boolean existePasajero(String documento) {
 
         for (PasajeroVO pasajero : listaPasajeros) {
