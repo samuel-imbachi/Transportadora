@@ -8,6 +8,7 @@ public class HorarioControl {
     private ArrayList<HorarioVO> listaHorarios;
 
     public HorarioControl() {
+
         listaHorarios = new ArrayList<>();
     }
 
