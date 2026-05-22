@@ -15,6 +15,8 @@ public class AsientoControl {
         listaAsientos.add(asiento);
     }
 
+    public ArrayList<AsientoVO> getListaAsientos() { return listaAsientos;}
+
     public void mostrarAsientos() {
 
         if (listaAsientos.isEmpty()) {
@@ -28,9 +30,5 @@ public class AsientoControl {
             System.out.println("Ocupado: " + asiento.isOcupado());
             System.out.println("-------------------------");
         }
-    }
-
-    public ArrayList<AsientoVO> getListaAsientos() {
-        return listaAsientos;
     }
 }

@@ -73,9 +73,5 @@ public class PasajeroControl {
             System.out.println("-------------------------");
         }
     }
-
-    public ArrayList<PasajeroVO> getListaPasajeros() {
-        return listaPasajeros;
-    }
 }
 

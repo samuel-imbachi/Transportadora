@@ -1,11 +1,14 @@
 package co.edu.poligran.paradigmas;
 
-import co.edu.poligran.paradigmas.frontend.Programa;
+import co.edu.poligran.paradigmas.frontend.VentanaPrincipal;
 
 public class Main {
 
     public static void main(String[] args) {
-        Programa programa = new Programa();
-        programa.iniciar();
+
+        VentanaPrincipal ventana =
+                new VentanaPrincipal();
+
+        ventana.setVisible(true);
     }
 }

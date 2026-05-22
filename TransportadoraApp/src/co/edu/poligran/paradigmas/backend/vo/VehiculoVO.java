@@ -2,6 +2,10 @@ package co.edu.poligran.paradigmas.backend.vo;
 
 public class VehiculoVO {
 
+    private String ruta;
+    private String horaSalida;
+    private String horaLlegada;
+    private int cantidadBoletos;
     private String placa;
     private String modelo;
     private int capacidad;
@@ -14,14 +18,22 @@ public class VehiculoVO {
     public VehiculoVO(String placa,
                       String modelo,
                       int capacidad,
-                      String ciudadDestino) {
+                      String ciudadDestino,
+                      String ruta,
+                      String horaSalida,
+                      String horaLlegada) {
 
         this.placa = placa;
         this.modelo = modelo;
         this.capacidad = capacidad;
         this.ciudadDestino = ciudadDestino;
 
+        this.ruta = ruta;
+        this.horaSalida = horaSalida;
+        this.horaLlegada = horaLlegada;
+
         this.cuposDisponibles = capacidad;
+        this.cantidadBoletos = capacidad;
     }
 
     public String getPlaca() {

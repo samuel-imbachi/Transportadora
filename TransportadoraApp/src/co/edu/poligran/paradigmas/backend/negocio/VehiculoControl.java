@@ -90,8 +90,4 @@ public class VehiculoControl {
             System.out.println("-------------------------");
         }
     }
-
-    public ArrayList<VehiculoVO> getListaVehiculos() {
-        return listaVehiculos;
-    }
 }

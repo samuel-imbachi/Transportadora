@@ -2,16 +2,32 @@ package co.edu.poligran.paradigmas.backend.vo;
 
 public class PasajeroVO extends PersonaVO {
 
+    private String codigoBoleto;
+    private String ruta;
+    private String horario;
     private String destino;
     private String placaVehiculo;
 
     public PasajeroVO() {
     }
 
-    public PasajeroVO(String nombre, String documento, int edad, String destino, String placaVehiculo) {
+    public PasajeroVO(String nombre,
+                      String documento,
+                      int edad,
+                      String destino,
+                      String placaVehiculo,
+                      String codigoBoleto,
+                      String ruta,
+                      String horario) {
+
         super(nombre, documento, edad);
+
         this.destino = destino;
         this.placaVehiculo = placaVehiculo;
+
+        this.codigoBoleto = codigoBoleto;
+        this.ruta = ruta;
+        this.horario = horario;
     }
 
     public String getDestino() {
