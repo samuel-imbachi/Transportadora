@@ -32,6 +32,7 @@ public class RutaControl {
     }
 
     public ArrayList<RutaVO> getListaRutas() {
+
         return listaRutas;
     }
 
