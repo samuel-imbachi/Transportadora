@@ -31,6 +31,7 @@ public class PasajeroControl {
             }
         }
     }
+    public void eliminarPasajero(String documento) {
 
     public boolean existePasajero(String documento) {
 
