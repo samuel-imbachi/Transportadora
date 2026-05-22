@@ -15,6 +15,23 @@ public class PasajeroControl {
         listaPasajeros.add(pasajero);
     }
 
+    public void actualizarPasajero(String documento,
+                                   PasajeroVO nuevo) {
+
+        for (int i = 0;
+             i < listaPasajeros.size();
+             i++) {
+
+            if (listaPasajeros.get(i)
+                    .getDocumento()
+                    .equals(documento)) {
+
+                listaPasajeros.set(i, nuevo);
+                return;
+            }
+        }
+    }
+
     public boolean existePasajero(String documento) {
 
         for (PasajeroVO pasajero : listaPasajeros) {
