@@ -28,4 +28,15 @@ public class PasajeroVO extends PersonaVO {
     public void setPlacaVehiculo(String placaVehiculo) {
         this.placaVehiculo = placaVehiculo;
     }
+    public String getCodigoBoleto() {
+        return codigoBoleto;
+    }
+
+    public String getRuta() {
+        return ruta;
+    }
+
+    public String getHorario() {
+        return horario;
+    }
 }
