@@ -8,6 +8,7 @@ public class BoletoControl {
     private ArrayList<BoletoVO> listaBoletos;
 
     public BoletoControl() {
+
         listaBoletos = new ArrayList<>();
     }
 
