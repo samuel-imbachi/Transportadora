@@ -32,6 +32,7 @@ public class BoletoControl {
     }
 
     public ArrayList<BoletoVO> getListaBoletos() {
+
         return listaBoletos;
     }
 
