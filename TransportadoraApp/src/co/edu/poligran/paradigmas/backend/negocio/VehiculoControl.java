@@ -13,6 +13,30 @@ public class VehiculoControl {
     public void agregarVehiculo(VehiculoVO vehiculo) {
         listaVehiculos.add(vehiculo);
     }
+    public void actualizarVehiculo(String placa,
+                                   VehiculoVO nuevoVehiculo) {
+
+        for (int i = 0;
+             i < listaVehiculos.size();
+             i++) {
+
+            if (listaVehiculos.get(i)
+                    .getPlaca()
+                    .equalsIgnoreCase(placa)) {
+
+                listaVehiculos.set(i, nuevoVehiculo);
+                return;
+            }
+        }
+    }
+    public void eliminarVehiculo(String placa) {
+
+        listaVehiculos.removeIf(
+                vehiculo -> vehiculo
+                        .getPlaca()
+                        .equalsIgnoreCase(placa)
+        );
+    }
     public boolean existeVehiculo(String placa) {
 
         for (VehiculoVO vehiculo : listaVehiculos) {
