@@ -34,4 +34,13 @@ public class BoletoControl {
     public ArrayList<BoletoVO> getListaBoletos() {
         return listaBoletos;
     }
+
+    public void eliminarBoleto(String codigo) {
+
+        listaBoletos.removeIf(
+                boleto -> boleto
+                        .getCodigo()
+                        .equalsIgnoreCase(codigo)
+        );
+    }
 }
