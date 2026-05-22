@@ -34,4 +34,12 @@ public class RutaControl {
     public ArrayList<RutaVO> getListaRutas() {
         return listaRutas;
     }
+
+    public void eliminarRuta(String nombre) {
+
+        listaRutas.removeIf(
+                ruta -> ruta.getNombreRuta()
+                        .equalsIgnoreCase(nombre)
+        );
+    }
 }
