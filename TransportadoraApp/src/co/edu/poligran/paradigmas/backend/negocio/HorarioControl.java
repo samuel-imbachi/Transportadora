@@ -33,4 +33,13 @@ public class HorarioControl {
     public ArrayList<HorarioVO> getListaHorarios() {
         return listaHorarios;
     }
+
+    public void eliminarHorario(String salida) {
+
+        listaHorarios.removeIf(
+                horario -> horario
+                        .getHoraSalida()
+                        .equalsIgnoreCase(salida)
+        );
+    }
 }
