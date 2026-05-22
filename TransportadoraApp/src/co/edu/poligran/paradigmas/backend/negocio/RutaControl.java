@@ -12,6 +12,7 @@ public class RutaControl {
     }
 
     public void agregarRuta(RutaVO ruta) {
+
         listaRutas.add(ruta);
     }
 
