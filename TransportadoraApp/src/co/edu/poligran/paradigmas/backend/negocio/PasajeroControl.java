@@ -14,6 +14,7 @@ public class PasajeroControl {
     public void registrarPasajero(PasajeroVO pasajero) {
         listaPasajeros.add(pasajero);
     }
+
     public boolean existePasajero(String documento) {
 
         for (PasajeroVO pasajero : listaPasajeros) {
