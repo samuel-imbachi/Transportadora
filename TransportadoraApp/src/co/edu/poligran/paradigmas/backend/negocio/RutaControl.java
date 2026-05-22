@@ -8,6 +8,7 @@ public class RutaControl {
     private ArrayList<RutaVO> listaRutas;
 
     public RutaControl() {
+
         listaRutas = new ArrayList<>();
     }
 
