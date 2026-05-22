@@ -25,6 +25,12 @@ public class PasajeroControl {
 
         return false;
     }
+
+    public ArrayList<PasajeroVO> getListaPasajeros() {
+
+        return listaPasajeros;
+    }
+
     public void mostrarPasajeros() {
 
         if (listaPasajeros.isEmpty()) {
