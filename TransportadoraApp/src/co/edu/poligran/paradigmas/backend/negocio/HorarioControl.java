@@ -12,6 +12,7 @@ public class HorarioControl {
     }
 
     public void agregarHorario(HorarioVO horario) {
+
         listaHorarios.add(horario);
     }
 
