@@ -10,7 +10,6 @@ public class VehiculoControl {
     public VehiculoControl() {
         listaVehiculos = new ArrayList<>();
     }
-
     public void agregarVehiculo(VehiculoVO vehiculo) {
         listaVehiculos.add(vehiculo);
     }
