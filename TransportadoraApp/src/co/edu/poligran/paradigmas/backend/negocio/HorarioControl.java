@@ -31,6 +31,7 @@ public class HorarioControl {
     }
 
     public ArrayList<HorarioVO> getListaHorarios() {
+
         return listaHorarios;
     }
 
