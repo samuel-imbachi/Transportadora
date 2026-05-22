@@ -12,6 +12,7 @@ public class BoletoControl {
     }
 
     public void registrarBoleto(BoletoVO boleto) {
+
         listaBoletos.add(boleto);
     }
 
