@@ -24,6 +24,11 @@ public class VehiculoControl {
         }
         return false;
     }
+
+    public ArrayList<VehiculoVO> getListaVehiculos() {
+        return listaVehiculos;
+    }
+
     public VehiculoVO buscarVehiculoDisponible(String destino) {
 
         for (VehiculoVO vehiculo : listaVehiculos) {
