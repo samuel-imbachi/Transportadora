@@ -1,7 +1,9 @@
 package co.edu.poligran.paradigmas.frontend;
 
-import javax.swing.JLabel;
-import javax.swing.JPanel;
+import co.edu.poligran.paradigmas.backend.negocio.BoletoControl;
+import co.edu.poligran.paradigmas.backend.vo.BoletoVO;
+
+import javax.swing.*;
 
 public class PanelBoletos extends JPanel {
 
