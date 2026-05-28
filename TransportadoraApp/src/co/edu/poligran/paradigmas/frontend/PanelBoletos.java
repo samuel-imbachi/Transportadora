@@ -81,7 +81,9 @@ public class PanelBoletos extends JPanel {
 
         add(scroll);
 
-        titulo.setBounds(20,20,300,30);
+        btnCrear.addActionListener(
+                e -> crearBoleto()
+        );
 
         btnMostrar.addActionListener(
                 e -> mostrarBoletos()
