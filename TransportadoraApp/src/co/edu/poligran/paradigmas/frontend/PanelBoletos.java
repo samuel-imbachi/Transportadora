@@ -5,6 +5,19 @@ import javax.swing.JPanel;
 
 public class PanelBoletos extends JPanel {
 
+    private JTextField txtCodigo;
+    private JTextField txtPasajero;
+    private JTextField txtPrecio;
+
+    private JTextArea area;
+
+    private JButton btnCrear;
+    private JButton btnMostrar;
+    private JButton btnActualizar;
+    private JButton btnEliminar;
+
+    private BoletoControl boletoControl;
+
     public PanelBoletos() {
 
         boletoControl = new BoletoControl();
