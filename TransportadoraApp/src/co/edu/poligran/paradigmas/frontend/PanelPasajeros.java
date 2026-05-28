@@ -108,6 +108,14 @@ public class PanelPasajeros extends JPanel {
 
         add(btnMostrar);
 
+        btnActualizar = new JButton("Actualizar");
+        btnActualizar.setBounds(20,390,170,40);
+        add(btnActualizar);
+
+        btnEliminar = new JButton("Eliminar");
+        btnEliminar.setBounds(230,390,170,40);
+        add(btnEliminar);
+
         area = new JTextArea();
 
         area.setBounds(380,20,500,500);
