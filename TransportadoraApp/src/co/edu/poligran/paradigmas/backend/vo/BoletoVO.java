@@ -3,8 +3,8 @@ package co.edu.poligran.paradigmas.backend.vo;
 public class BoletoVO {
 
     private String codigo;
-    private String pasajero;
-    private double valor;
+    private String nombrePasajero;
+    private double precio;
 
     public BoletoVO(String codigo,
                     String nombrePasajero,
