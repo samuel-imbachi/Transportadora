@@ -7,6 +7,8 @@ public class PanelBoletos extends JPanel {
 
     public PanelBoletos() {
 
+        boletoControl = new BoletoControl();
+
         setLayout(null);
 
         JLabel lblCodigo =
