@@ -104,7 +104,7 @@ public class PanelPasajeros extends JPanel {
         btnMostrar =
                 new JButton("Mostrar");
 
-        btnMostrar.setBounds(180,240,140,40);
+        btnMostrar.setBounds(230,320,170,40);
 
         add(btnMostrar);
 
