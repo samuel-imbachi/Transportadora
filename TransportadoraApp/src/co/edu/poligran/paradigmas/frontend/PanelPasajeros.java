@@ -97,7 +97,7 @@ public class PanelPasajeros extends JPanel {
         btnRegistrar =
                 new JButton("Registrar");
 
-        btnRegistrar.setBounds(20,240,140,40);
+        btnRegistrar.setBounds(20,320,170,40);
 
         add(btnRegistrar);
 
