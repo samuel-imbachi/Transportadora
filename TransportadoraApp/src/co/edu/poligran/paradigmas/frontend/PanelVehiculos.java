@@ -105,7 +105,7 @@ public class PanelVehiculos extends JPanel {
         add(btnActualizar);
 
         btnEliminar = new JButton("Eliminar");
-        btnEliminar.setBounds(180,390,140,40);
+        btnEliminar.setBounds(230,620,170,40);
         add(btnEliminar);
 
         btnGuardar.addActionListener(new ActionListener() {
