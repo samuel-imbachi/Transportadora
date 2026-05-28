@@ -332,4 +332,59 @@ public class PanelPasajeros extends JPanel {
         txtEdad.setText("");
         txtDestino.setText("");
     }
+    private void actualizarPasajero() {
+
+        String documento =
+                txtDocumento.getText();
+
+        for (PasajeroVO pasajero :
+                pasajeroControl.getListaPasajeros()) {
+
+            if (pasajero.getDocumento()
+                    .equals(documento)) {
+
+                pasajero.setNombre(
+                        txtNombre.getText()
+                );
+
+                pasajero.setEdad(
+                        Integer.parseInt(
+                                txtEdad.getText()
+                        )
+                );
+
+                pasajero.setDestino(
+                        txtDestino.getText()
+                );
+
+                JOptionPane.showMessageDialog(
+                        null,
+                        "Pasajero actualizado"
+                );
+
+                return;
+            }
+        }
+
+        JOptionPane.showMessageDialog(
+                null,
+                "Pasajero no encontrado"
+        );
+    }
+    private void eliminarPasajero() {
+
+        String documento =
+                txtDocumento.getText();
+
+        pasajeroControl.eliminarPasajero(
+                documento
+        );
+
+        JOptionPane.showMessageDialog(
+                null,
+                "Pasajero eliminado"
+        );
+
+        mostrarPasajeros();
+    }
 }
