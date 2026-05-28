@@ -30,8 +30,9 @@ public class BoletoVO {
         return nombrePasajero;
     }
 
-    public void setPasajero(String pasajero) {
-        this.pasajero = pasajero;
+    public void setNombrePasajero(String nombrePasajero) {
+
+        this.nombrePasajero = nombrePasajero;
     }
 
     public double getValor() {
