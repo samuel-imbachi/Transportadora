@@ -108,4 +108,37 @@ public class PanelRutas extends JPanel {
 
         mostrarRutas();
     }
+
+    private void actualizarRuta() {
+
+        String vieja =
+                txtRuta.getText();
+
+        String nueva =
+                JOptionPane.showInputDialog(
+                        "Nueva ruta:"
+                );
+
+        for (RutaVO ruta :
+                rutaControl.getListaRutas()) {
+
+            if (ruta.getNombreRuta()
+                    .equalsIgnoreCase(vieja)) {
+
+                ruta.setNombreRuta(
+                        nueva
+                );
+
+                JOptionPane.showMessageDialog(
+                        null,
+                        "Ruta actualizada"
+                );
+
+                mostrarRutas();
+
+                return;
+            }
+        }
+    }
+
 }
