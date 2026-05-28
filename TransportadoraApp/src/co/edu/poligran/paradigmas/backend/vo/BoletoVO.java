@@ -11,8 +11,8 @@ public class BoletoVO {
                     double precio) {
 
         this.codigo = codigo;
-        this.pasajero = pasajero;
-        this.valor = valor;
+        this.nombrePasajero = nombrePasajero;
+        this.precio = precio;
     }
 
     public String getCodigo() {
