@@ -131,6 +131,14 @@ public class PanelPasajeros extends JPanel {
 
             mostrarPasajeros();
         });
+
+        btnActualizar.addActionListener(
+                e -> actualizarPasajero()
+        );
+
+        btnEliminar.addActionListener(
+                e -> eliminarPasajero()
+        );
     }
 
     // ===================================================
