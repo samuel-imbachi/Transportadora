@@ -101,7 +101,7 @@ public class PanelVehiculos extends JPanel {
         add(area);
 
         btnActualizar = new JButton("Actualizar");
-        btnActualizar.setBounds(20,390,140,40);
+        btnActualizar.setBounds(20,620,170,40);
         add(btnActualizar);
 
         btnEliminar = new JButton("Eliminar");
