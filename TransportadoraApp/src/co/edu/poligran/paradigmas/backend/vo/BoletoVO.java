@@ -35,8 +35,9 @@ public class BoletoVO {
         this.nombrePasajero = nombrePasajero;
     }
 
-    public double getValor() {
-        return valor;
+    public double getPrecio() {
+
+        return precio;
     }
 
     public void setValor(double valor) {
