@@ -25,8 +25,9 @@ public class BoletoVO {
         this.codigo = codigo;
     }
 
-    public String getPasajero() {
-        return pasajero;
+    public String getNombrePasajero() {
+
+        return nombrePasajero;
     }
 
     public void setPasajero(String pasajero) {
