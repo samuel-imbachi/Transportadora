@@ -16,6 +16,7 @@ public class BoletoVO {
     }
 
     public String getCodigo() {
+
         return codigo;
     }
 
