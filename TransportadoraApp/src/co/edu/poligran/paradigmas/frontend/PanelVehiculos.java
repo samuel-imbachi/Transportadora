@@ -89,7 +89,7 @@ public class PanelVehiculos extends JPanel {
         add(txtDestino);
 
         btnGuardar = new JButton("Guardar");
-        btnGuardar.setBounds(20,240,140,40);
+        btnGuardar.setBounds(20,560,170,40);
         add(btnGuardar);
 
         btnMostrar = new JButton("Mostrar");
