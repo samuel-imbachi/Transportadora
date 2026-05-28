@@ -93,7 +93,7 @@ public class PanelVehiculos extends JPanel {
         add(btnGuardar);
 
         btnMostrar = new JButton("Mostrar");
-        btnMostrar.setBounds(180,240,140,40);
+        btnMostrar.setBounds(230,560,170,40);
         add(btnMostrar);
 
         area = new JTextArea();
