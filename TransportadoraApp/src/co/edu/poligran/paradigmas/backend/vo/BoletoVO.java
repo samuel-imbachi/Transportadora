@@ -6,8 +6,9 @@ public class BoletoVO {
     private String pasajero;
     private double valor;
 
-    public BoletoVO() {
-    }
+    public BoletoVO(String codigo,
+                    String nombrePasajero,
+                    double precio) {
 
     public BoletoVO(String codigo, String pasajero, double valor) {
         this.codigo = codigo;
