@@ -40,7 +40,8 @@ public class BoletoVO {
         return precio;
     }
 
-    public void setValor(double valor) {
-        this.valor = valor;
+    public void setPrecio(double precio) {
+
+        this.precio = precio;
     }
 }
