@@ -201,6 +201,72 @@ public class PanelVehiculos extends JPanel {
             );
         }
     }
+    private void actualizarVehiculo() {
+
+        String placa =
+                txtPlaca.getText();
+
+        for (VehiculoVO vehiculo :
+                vehiculoControlGlobal
+                        .getListaVehiculos()) {
+
+            if (vehiculo.getPlaca()
+                    .equalsIgnoreCase(placa)) {
+
+                vehiculo.setModelo(
+                        txtModelo.getText()
+                );
+
+                vehiculo.setCapacidad(
+                        Integer.parseInt(
+                                txtCapacidad.getText()
+                        )
+                );
+
+                vehiculo.setCiudadDestino(
+                        txtDestino.getText()
+                );
+
+                vehiculo.setRuta(
+                        txtRuta.getText()
+                );
+
+                vehiculo.setHoraSalida(
+                        txtHoraSalida.getText()
+                );
+
+                vehiculo.setHoraLlegada(
+                        txtHoraLlegada.getText()
+                );
+
+                JOptionPane.showMessageDialog(
+                        null,
+                        "Vehículo actualizado"
+                );
+
+                return;
+            }
+        }
+
+        JOptionPane.showMessageDialog(
+                null,
+                "Vehículo no encontrado"
+        );
+    }
+
+    private void eliminarVehiculo() {
+
+        vehiculoControlGlobal.eliminarVehiculo(
+                txtPlaca.getText()
+        );
+
+        JOptionPane.showMessageDialog(
+                null,
+                "Vehículo eliminado"
+        );
+
+        mostrarVehiculos();
+    }
 
     private void limpiar() {
 
