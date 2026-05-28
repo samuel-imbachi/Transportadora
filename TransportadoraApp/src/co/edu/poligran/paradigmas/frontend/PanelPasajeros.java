@@ -23,6 +23,8 @@ public class PanelPasajeros extends JPanel {
 
     private JButton btnRegistrar;
     private JButton btnMostrar;
+    private JButton btnActualizar;
+    private JButton btnEliminar;
     private VehiculoControl vehiculoControl;
     private PasajeroControl pasajeroControl;
     private BoletoControl boletoControl;
