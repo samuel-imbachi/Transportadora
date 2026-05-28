@@ -9,8 +9,60 @@ public class PanelBoletos extends JPanel {
 
         setLayout(null);
 
-        JLabel titulo =
-                new JLabel("CRUD BOLETOS");
+        JLabel lblCodigo =
+                new JLabel("Código:");
+
+        lblCodigo.setBounds(20,20,100,30);
+        add(lblCodigo);
+
+        txtCodigo = new JTextField();
+        txtCodigo.setBounds(120,20,200,30);
+        add(txtCodigo);
+
+        JLabel lblPasajero =
+                new JLabel("Pasajero:");
+
+        lblPasajero.setBounds(20,70,100,30);
+        add(lblPasajero);
+
+        txtPasajero = new JTextField();
+        txtPasajero.setBounds(120,70,200,30);
+        add(txtPasajero);
+
+        JLabel lblPrecio =
+                new JLabel("Precio:");
+
+        lblPrecio.setBounds(20,120,100,30);
+        add(lblPrecio);
+
+        txtPrecio = new JTextField();
+        txtPrecio.setBounds(120,120,200,30);
+        add(txtPrecio);
+
+        btnCrear = new JButton("Crear");
+        btnCrear.setBounds(20,200,150,40);
+        add(btnCrear);
+
+        btnMostrar = new JButton("Mostrar");
+        btnMostrar.setBounds(190,200,150,40);
+        add(btnMostrar);
+
+        btnActualizar = new JButton("Actualizar");
+        btnActualizar.setBounds(20,260,150,40);
+        add(btnActualizar);
+
+        btnEliminar = new JButton("Eliminar");
+        btnEliminar.setBounds(190,260,150,40);
+        add(btnEliminar);
+
+        area = new JTextArea();
+
+        JScrollPane scroll =
+                new JScrollPane(area);
+
+        scroll.setBounds(420,20,500,500);
+
+        add(scroll);
 
         titulo.setBounds(20,20,300,30);
 
